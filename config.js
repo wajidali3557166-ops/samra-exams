@@ -12,8 +12,8 @@
 //          rules (RLS) are what protect your data.
 // =====================================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_PROJECT_URL_HERE",          // <-- CHANGE
-  SUPABASE_ANON_KEY: "PASTE_YOUR_ANON_OR_PUBLISHABLE_KEY_HERE", // <-- CHANGE
+  SUPABASE_URL: "https://ttjnfxtwqaxoqjoqxqac.supabase.co",          // <-- CHANGE
+  SUPABASE_ANON_KEY: "sb_publishable_G3hdY60pNEByy3MYdk7gIQ_As6fjez1", // <-- CHANGE
 
   // Students log in with a username. Behind the scenes it becomes
   // username@EMAIL_DOMAIN. Keep this as it is (do not change after
